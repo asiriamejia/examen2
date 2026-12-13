@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Shell x:Class="examen2.AppShell"
+       xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+       xmlns:v="clr-namespace:examen2.Views">
+
+    <!-- Pantalla de inicio -->
+    <ShellContent Route="login"
+                  Title="Iniciar sesión"
+                  ContentTemplate="{DataTemplate v:LoginPage}" />
+
+    <!-- Pestañas después del login -->
+    <TabBar Route="main">
+        <ShellContent Route="perfil"
+                      Title="Perfil"
+                      ContentTemplate="{DataTemplate v:PerfilPage}" />
+
+        <ShellContent Route="usuarios"
+                      Title="Usuarios"
+                      ContentTemplate="{DataTemplate v:ListadoPage}" />
+    </TabBar>
+
+</Shell>

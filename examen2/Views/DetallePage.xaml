@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage x:Class="examen2.Views.DetallePage"
+             xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             Title="Detalle">
+    <VerticalStackLayout Padding="20" Spacing="12">
+        <Image Source="{Binding Image}" HeightRequest="160" />
+        <Label Text="{Binding NombreCompleto}" FontSize="24" HorizontalOptions="Center" />
+        <Label Text="{Binding Username, StringFormat='Usuario: {0}'}" />
+        <Label Text="{Binding Age, StringFormat='Edad: {0}'}" />
+        <Label Text="{Binding Email, StringFormat='Correo: {0}'}" />
+        <Label Text="{Binding Phone, StringFormat='Teléfono: {0}'}" />
+    </VerticalStackLayout>
+</ContentPage>

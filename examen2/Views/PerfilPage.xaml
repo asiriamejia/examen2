@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage x:Class="examen2.Views.PerfilPage"
+             xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             Title="Perfil">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="12">
+            <Image x:Name="imgPerfil" HeightRequest="120" />
+            <Label x:Name="lblNombre" FontSize="22" HorizontalOptions="Center" />
+            <Label x:Name="lblCorreo" HorizontalOptions="Center" />
+            <Button Text="Tomar foto" Clicked="OnTomarFoto" />
+            <Button Text="Elegir de galería" Clicked="OnGaleria" />
+            <Image x:Name="imgFoto" HeightRequest="200" />
+            <Button Text="Obtener ubicación" Clicked="OnUbicacion" />
+            <Label x:Name="lblUbicacion" HorizontalOptions="Center" />
+            <Button Text="Cerrar sesión" BackgroundColor="Firebrick" Clicked="OnCerrarSesion" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
